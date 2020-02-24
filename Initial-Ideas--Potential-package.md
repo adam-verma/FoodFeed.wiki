@@ -1,8 +1,6 @@
 -Streaming-
-Video.js API
-
-
-
+1. Video.js API
+2. Mux
 
 -Chat Platform-
 1. Sendbird
