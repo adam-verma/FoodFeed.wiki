@@ -62,11 +62,16 @@
 
 ## MVP
 
-- List the Must Have Features
+- User Authentication for Streamers and Viewers 
+- Chat Application
+- Video Streaming Platform 
+- Location Pairing between Streamers and Viewers 
+- Profile Management for Streamers and Viewers
 
 ## Stretch Goals
 
-- What you will try to accomplish after MVP
+- Food Product Payment Application
+- Food Handler's Certification Assistance 
 
 ## Future Development
 
