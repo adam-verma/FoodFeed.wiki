@@ -39,7 +39,7 @@
 - Handlebars.Js
 
 ## APIs
-**Chat APIs: **
+**Chat APIs:**
 - Sendbird
 -Twilio
 - PubNub
