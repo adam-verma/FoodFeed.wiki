@@ -9,9 +9,9 @@
 ## Developers
 
 - Developer 1: Adam Verma
-  - Portfolio
-  - Github
-  - LinkedIn
+  - Portfolio: https://adam-verma.github.io/Responsive-Portfolio/
+  - Github: https://github.com/adam-verma
+  - LinkedIn: https://www.linkedin.com/in/adam-verma/
 - Developer 2: Kitrick Bell
   - Portfolio: https://kibell.github.io/Bootstrap-Portfolio/
   - Github: https://github.com/kibell
