@@ -41,7 +41,7 @@
 ## APIs
 **Chat APIs:**
 - Sendbird
--Twilio
+- Twilio
 - PubNub
 - Socket.io IC Build
 
