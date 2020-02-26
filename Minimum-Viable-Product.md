@@ -39,26 +39,26 @@
 - Handlebars.Js
 
 ## APIs
-Chat APIs: 
--Sendbird
+**Chat APIs: **
+- Sendbird
 -Twilio
--PubNub
--Socket.io IC Build
+- PubNub
+- Socket.io IC Build
 
-Stream APIs:
--Video.js
--Mux.js
+**Stream APIs:**
+- Video.js
+- Mux.js
 
-Locational APIs:
--Google Maps API
+**Locational APIs:**
+- Google Maps API
 
-Authentication APIs:
--Passport API
--OAuth API
+**Authentication APIs:**
+- Passport API
+- OAuth API
 
-Payment APIs:
--Paypal API
--Patreon API
+**Payment APIs:**
+- Paypal API
+- Patreon API
 
 ## MVP
 
