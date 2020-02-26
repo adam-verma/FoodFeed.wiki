@@ -17,9 +17,9 @@
   - Github: https://github.com/kibell
   - LinkedIn: https://www.linkedin.com/feed/
 - Developer 3: Daniel Devarajan
-  - Portfolio
-  - Github
-  - LinkedIn
+  - Portfolio: https://shielded-hollows-69469.herokuapp.com/
+  - Github: https://github.com/DAnMaN15726
+  - LinkedIn: https://www.linkedin.com/in/danieldev15726/
 
 ## Animated Gifs/Pictures of App
 
