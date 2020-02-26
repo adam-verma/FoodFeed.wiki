@@ -27,15 +27,19 @@
 
 ## Tech Stack
 
-- What languages is it written with
-- What libraries are used
-- Update at the end of the project
+** Languages **
+- Javascript
+- HTML/CSS
+
+** Libraries/Frameworks ** 
+- Bootstrap
+- Express
+- React.Js
+- Mongoose
+- Handlebars.Js
 
 ## APIs
-
-- List the two apis
-- Update it has the project evolves
-- make sure its accurate at the end
+- Passport.Js
 
 ## MVP
 
