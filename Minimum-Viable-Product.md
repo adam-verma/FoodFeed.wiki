@@ -40,6 +40,7 @@
 
 ## APIs
 - Passport.Js
+- Video.js
 
 ## MVP
 
