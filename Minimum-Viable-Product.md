@@ -80,4 +80,7 @@
 
 ## Credits/Resources
 
-- Any credits you should list to resources you used
+- https://www.thekitchendoor.com/kitchen-rental/prep
+- https://roaminghunger.com/blog/15623/ghost-kitchens-everything-you-must-know
+- https://socket.io/
+- https://www.twilio.com/chat- Any credits you should list to resources you used
