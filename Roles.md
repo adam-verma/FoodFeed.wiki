@@ -1,20 +1,20 @@
--Roles-
+# -Roles-
 
 
-Kitrick Bell
+# Kitrick Bell
 Role:
 Git-Hub Repo:
 Linked-In:
 
 
-Adam Verma
+# Adam Verma
 Role:
 Git-Hub Repo:
 Linked-In:
 
 
 
-Daniel Devarajan
-Role:
+# Daniel Devarajan
+Role: Front-End/Back-End/Flex
 Git-Hub Repo:
 Linked-In:
