@@ -27,11 +27,11 @@
 
 ## Tech Stack
 
-** Languages **
+**Languages**
 - Javascript
 - HTML/CSS
 
-** Libraries/Frameworks ** 
+**Libraries/Frameworks** 
 - Bootstrap
 - Express
 - React.Js
