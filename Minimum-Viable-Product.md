@@ -4,7 +4,7 @@
 
 ## Project Summary
 
-> Describe the problem or mission statement of the project in 2 - 3 sentences.
+>  Food feed is taking the world of culinary arts to the next level. With this app we want to give aspiring chefs the opportunity to share their recipes and showcase their talents through a live-streaming platform. This app will give Chefs of all levels the opportunity to display their product and sell their food to consumers within a certain radius locally. Users that want to use Food Feed to sell their products will fill out a form in which we will collect the information and provide them with a link that will allow them to  complete and obtain their Food Handling License. 
 
 ## Developers
 
