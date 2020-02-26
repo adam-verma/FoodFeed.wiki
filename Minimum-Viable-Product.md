@@ -66,7 +66,7 @@
 - Chat Application
 - Video Streaming Platform 
 - Location Pairing between Streamers and Viewers 
-- Profile Management for Streamers and Viewers
+- Profile Dashboard for Streamers and Viewers
 
 ## Stretch Goals
 
