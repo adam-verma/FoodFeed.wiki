@@ -8,15 +8,15 @@
 
 ## Developers
 
-- Developer 1: Role
+- Developer 1: Adam Verma
   - Portfolio
   - Github
   - LinkedIn
-- Developer 2: Role
-  - Portfolio
-  - Github
-  - LinkedIn
-- Developer 3: Role
+- Developer 2: Kitrick Bell
+  - Portfolio: https://kibell.github.io/Bootstrap-Portfolio/
+  - Github: https://github.com/kibell
+  - LinkedIn: https://www.linkedin.com/feed/
+- Developer 3: Daniel Devarajan
   - Portfolio
   - Github
   - LinkedIn
